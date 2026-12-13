@@ -5,7 +5,7 @@
       "id": "folha-de-quadros",
       "rotulo": "Folha de quadros",
       "descricao": "Uma folha de quadros a partir de uma frase: a história em poucos quadros lado a lado, numa imagem só, como um storyboard. O agente escreve a cena por código olhando fotos dela, o Estúdio confere, fotografa cada quadro e monta a imagem. Não renderiza vídeo, então sai em minutos. Quatro motores: Three.js + 3DGS, ASCII, Combinado e Sprite stacking.",
-      "versao": "0.2.1",
+      "versao": "0.2.2",
       "pasta": "modulo-folhas",
       "instalar": "instalar.sh",
       "desinstalar": "desinstalar.sh",

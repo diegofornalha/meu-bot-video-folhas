@@ -1,7 +1,7 @@
 # De onde vem esta pasta
 
 `generativo/` é uma cópia do motor do [Vídeo generativo](https://github.com/diegofornalha/meu-bot-video-generativo)
-(marca `video-generativo-v0.5.1`, commit `f264d47`): a cena, o palco (`base/`), as cenas de partida (`exemplos/`), os
+(marca `video-generativo-v0.5.2`, commit `6173444`): a cena, o palco (`base/`), as cenas de partida (`exemplos/`), os
 contratos, as fotos e a montagem da folha (`quadro.mjs`, `render.mjs`, `navegador.mjs`), os downloads (`fontes.mjs`) e o
 fatiador da sprite stacking. Ficou de fora só o que é do Estúdio generativo: `server.mjs` e `ui/`.
 
