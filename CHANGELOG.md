@@ -1,7 +1,20 @@
-# Changelog da Folha de quadros
+# Changelog do Folha de quadros
 
-Mesmo formato do CHANGELOG.md da raiz (o do Vídeo cartoon). A versão vale aqui, no `modulos.json` (módulo
-`folha-de-quadros`) e na marca `folha-de-quadros-v<versão>` do git.
+A versão vale aqui, no `modulos.json` (módulo `folha-de-quadros`) e na marca `folha-de-quadros-v<versão>` do git. Até a 0.2.0 o módulo
+morava no repositório [meu-bot-video](https://github.com/diegofornalha/meu-bot-video), em `folhas/`.
+
+## 0.2.1 — 2026-12-13
+
+### Mudou
+- **Repositório próprio**: o Folha de quadros passa a morar em `diegofornalha/meu-bot-video-folhas` e se instala colando o link em
+  Módulos › Meus módulos. O id (`folha-de-quadros`), a porta (8871) e a pasta dos dados (`~/.local/share/meu-bot-video/folhas`)
+  são os mesmos: os projetos de antes continuam lá.
+- Para testar sem tocar no Estúdio de verdade, os scripts aceitam `PORTA_DE_TESTE` (outra porta) e `MODULO_DADOS` (outra
+  pasta de dados) e `FOLHAS_SEM_BAIXAR=1` (não baixa nada ao ligar).
+- A cena, o palco e as fotos do Vídeo generativo vêm numa cópia em `generativo/` (do `video-generativo-v0.5.1`, ver
+  `generativo/DE-ONDE.md`): a Folha de quadros instala e funciona sem o Vídeo generativo instalado. As bibliotecas
+  baixadas continuam numa pasta só para os dois. O resumo do produto que o agente lê (`docs/produto.md`) também vem
+  junto.
 
 ## 0.2.0 — 2026-12-09
 

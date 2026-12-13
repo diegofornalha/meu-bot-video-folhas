@@ -1,7 +1,8 @@
 #!/bin/sh
 # Teste do módulo (contrato do meu-bot): linhas de ferramenta e uma linha "teste=ok" ou "teste=erro <motivo>".
 export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-printf 'ferramenta\testudio-folhas\tPágina do Estúdio de folhas em 127.0.0.1:8871\n'
+PORTA=${PORTA_DE_TESTE:-8871}
+printf 'ferramenta\testudio-folhas\tPágina do Estúdio de folhas em 127.0.0.1:%s\n' "$PORTA"
 printf 'ferramenta\tspark\tGaussian splats (3DGS) sobre o three.js (Spark, MIT)\n'
 printf 'ferramenta\tsprite-stacking\tPixel art em falso 3D, de fatias empilhadas (skill sprite-stacking, MIT)\n'
 RAIZ=$(cd "$(dirname "$0")/.." && pwd)
@@ -14,4 +15,4 @@ FALTA=$(node "$RAIZ/generativo/fontes.mjs" --estado 2>/dev/null | grep '=falta' 
 [ -z "$FALTA" ] || echo "aviso: ainda sem baixar: $FALTA(baixa na primeira folha do motor)" >&2
 TOKEN=""
 for f in "${MODULO_PAGINA_TOKEN:-}" "${MODULO_DIR:-$RAIZ/modulo-folhas}/pagina.token"; do [ -n "$f" ] && [ -f "$f" ] && { TOKEN=$(cat "$f"); break; }; done
-if curl -fsS "http://127.0.0.1:8871/api/saude${TOKEN:+?token=$TOKEN}" >/dev/null 2>&1; then echo "teste=ok"; else echo "teste=erro a página não respondeu em 127.0.0.1:8871"; fi
+if curl -fsS "http://127.0.0.1:$PORTA/api/saude${TOKEN:+?token=$TOKEN}" >/dev/null 2>&1; then echo "teste=ok"; else echo "teste=erro a página não respondeu em 127.0.0.1:$PORTA"; fi
