@@ -3,6 +3,13 @@
 A versão vale aqui, no `modulos.json` (módulo `folha-de-quadros`) e na marca `folha-de-quadros-v<versão>` do git. Até a 0.2.0 o módulo
 morava no repositório [meu-bot-video](https://github.com/diegofornalha/meu-bot-video), em `folhas/`.
 
+## 0.2.2 — 2026-12-13
+
+### Corrigido
+- Com um atalho (link simbólico) no caminho do módulo, o instalador não baixava as bibliotecas dos motores e o teste
+  não dizia o que faltava (no macOS, `/var` aponta para `/private/var`). A cópia do motor em `generativo/` passa a ser a
+  do `video-generativo-v0.5.2`, que compara os caminhos reais.
+
 ## 0.2.1 — 2026-12-13
 
 ### Mudou
